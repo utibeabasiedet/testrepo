@@ -1,0 +1,54 @@
+/* selector{
+    property: value;;
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background-color: black; */
+}
+p{
+    color: white;
+    font-size: 30px;
+    background-color: black;
+
+}
+.para{
+    color: red;
+    font-size: 40px;
+    background-color: yellow;
+}
+#para{
+    color: green;
+    font-size: 50px;
+    background-color: pink;
+}
+.combine p{
+    color: blue;
+    font-size: 60px;
+    background-color: grey;
+}
+.combine > p{
+    color: purple;
+    font-size: 70px;
+    background-color: orange;
+    }
+
+button{
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    }
+button:hover{
+    background-color: white;
+    color: black;
+    }
+
+    /* hostname=dpg-d3t8e5qli9vc73drh6e0-a
+    user=muramotodb_user
+    database=muramotodb
+    password=9FacKaseCOrtD5Id9ABFQKHw79BYqDcN */
